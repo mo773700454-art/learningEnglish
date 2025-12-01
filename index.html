@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>English Learning Platform</title>
+
+  <style>
+    /* Smooth scroll for internal links */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Base styles */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3f4f6;
+      color: #111827;
+      line-height: 1.6;
+    }
+
+    h1, h2, h3 {
+      margin: 0 0 0.5rem;
+      color: #0f172a;
+    }
+
+    p {
+      margin: 0 0 0.5rem;
+      color: #374151;
+    }
+
+    /* Layout */
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 1rem;
+    }
+
+    .section {
+      margin: 2rem 0;
+    }
+
+    .grid {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .grid-3 {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    @media (max-width: 768px) {
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Header & navigation */
+    header {
+      background: #1d4ed8;
+      color: white;
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      margin-right: 0.7rem;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Cards */
+    .card {
+      background: white;
+      padding: 1rem;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+    }
+
+    /* Button */
+    .btn {
+      display: inline-block;
+      padding: 0.6rem 1.2rem;
+      background: #1d4ed8;
+      color: white;
+      border-radius: 30px;
+      text-decoration: none;
+      margin-top: 1rem;
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+
+    .btn:hover {
+      opacity: 0.95;
+    }
+
+    /* Table */
+    table {
+      width: 100%;
+      background: white;
+      border-radius: 10px;
+      border-collapse: collapse;
+      overflow: hidden;
+    }
+
+    th, td {
+      padding: 0.7rem;
+      border-bottom: 1px solid #ddd;
+    }
+
+    thead {
+      background: #e5e7eb;
+    }
+
+    /* Form */
+    input, textarea {
+      width: 100%;
+      padding: 0.6rem;
+      margin-bottom: 0.7rem;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-family: inherit;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container">
+      <strong>English Learning Platform</strong>
+      <nav>
+        <a href="#hero">Home</a>
+        <a href="#levels">Levels</a>
+        <a href="#skills">Skills</a>
+        <a href="#lessons">Lessons</a>
+        <a href="#videos">Videos</a>
+        <a href="#exercises">Exercises</a>
+        <a href="#resources">Resources</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Hero section -->
+    <section id="hero" class="section">
+      <h1>Learn English Step by Step</h1>
+      <p>
+        This platform helps you learn English with levels, skills, lessons, videos,
+        exercises, and useful resources. The design is simple and easy to extend with JavaScript later.
+      </p>
+      <!-- TODO: Replace # with your real JavaScript project URL after deployment -->
+      <a class="btn" href="#" target="_blank">Open My JavaScript Project</a>
+    </section>
+
+    <!-- Levels section -->
+    <section id="levels" class="section">
+      <h2>Levels</h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <h3>A1 – Beginner</h3>
+          <p>Very basic English for everyday situations.</p>
+        </div>
+        <div class="card">
+          <h3>A2 – Elementary</h3>
+          <p>Simple communication in familiar topics.</p>
+        </div>
+        <div class="card">
+          <h3>B1 – Intermediate</h3>
+          <p>More confident communication in English.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills section -->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <h3>Listening</h3>
+          <p>Understand short audio and conversations.</p>
+        </div>
+        <div class="card">
+          <h3>Speaking</h3>
+          <p>Practice pronunciation and simple dialogues.</p>
+        </div>
+        <div class="card">
+          <h3>Reading</h3>
+          <p>Read short texts and stories.</p>
+        </div>
+        <div class="card">
+          <h3>Writing</h3>
+          <p>Write sentences and short paragraphs.</p>
+        </div>
+        <div class="card">
+          <h3>Grammar</h3>
+          <p>Learn tenses and basic grammar rules.</p>
+        </div>
+        <div class="card">
+          <h3>Vocabulary</h3>
+          <p>Build useful word lists by topic.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lessons section -->
+    <section id="lessons" class="section">
+      <h2>Lessons</h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <h3>Lesson 1 – Greetings</h3>
+          <p>Say hello and introduce yourself (A1).</p>
+        </div>
+        <div class="card">
+          <h3>Lesson 2 – Daily Routine</h3>
+          <p>Talk about your day using the present simple (A2).</p>
+        </div>
+        <div class="card">
+          <h3>Lesson 3 – At the Restaurant</h3>
+          <p>Order food and ask about the menu (A2).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Lessons section (improvement: real YouTube links) -->
+    <section id="videos" class="section">
+      <h2>Video Lessons</h2>
+      <p>Use these videos to improve your listening and speaking.</p>
+      <div class="grid grid-3">
+        <div class="card">
+          <h3>Greetings & Introductions</h3>
+          <a target="_blank" href="https://www.youtube.com/watch?v=WdjtZ9jE3Qw">Watch Video</a>
+        </div>
+        <div class="card">
+          <h3>Daily Routine</h3>
+          <a target="_blank" href="https://www.youtube.com/watch?v=7RSp9YVkfZg">Watch Video</a>
+        </div>
+        <div class="card">
+          <h3>Restaurant English</h3>
+          <a target="_blank" href="https://www.youtube.com/watch?v=Q9zQ9xN0XI4">Watch Video</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exercises section -->
+    <section id="exercises" class="section">
+      <h2>Exercises</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Type</th>
+            <th>Description</th>
+            <th>Example</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Fill in the blanks</td>
+            <td>Complete the sentence with the correct word.</td>
+            <td>I ___ English every day. (study)</td>
+          </tr>
+          <tr>
+            <td>Multiple choice</td>
+            <td>Choose the correct option.</td>
+            <td>He ___ to school. (go / goes / going)</td>
+          </tr>
+          <tr>
+            <td>Matching</td>
+            <td>Match phrases with their meanings.</td>
+            <td>Hello → Hi</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Resources section -->
+    <section id="resources" class="section">
+      <h2>Resources</h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <h3>Online Dictionary</h3>
+          <a href="https://dictionary.cambridge.org" target="_blank">Cambridge Dictionary</a>
+        </div>
+        <div class="card">
+          <h3>YouTube Channel</h3>
+          <a href="https://www.youtube.com/@BBCLearningEnglishOfficial" target="_blank">BBC Learning English</a>
+        </div>
+        <div class="card">
+          <h3>PDF Sample</h3>
+          <a href="#" target="_blank">Grammar PDF (sample)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Feedback section -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <div class="card">
+        <form>
+          <input type="text" placeholder="Name">
+          <input type="email" placeholder="Email">
+          <textarea placeholder="Message..."></textarea>
+          <button class="btn" type="submit">Send (demo)</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer style="text-align:center;padding:1rem;color:#555;">
+    © 2025 English Learning Platform
+  </footer>
+
+</body>
+</html>
